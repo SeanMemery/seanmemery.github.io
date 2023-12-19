@@ -14,7 +14,7 @@ description              : &description
 url                      : "https://seanmemery.github.io/site/"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "https://seanmemery.github.io/site/"
-teaser                   :  # filename of teaser fallback teaser image placed in /images/, .e.g. "500x300.png"
+teaser                   : "500x300.png" # filename of teaser fallback teaser image placed in /images/, .e.g. "500x300.png"
 breadcrumbs              : false # true, false (default)
 words_per_minute         : 160
 future                   : true
@@ -82,9 +82,9 @@ analytics:
 author:
   name             : "Sean Memery"
   avatar           : "profile.png"
-  bio              : "PhD student at Edinburgh NLP, member of the Institute of Behaviour Action and Perception (IPAB) and Edinburgh Graphics Group."
+  bio              : "PhD student at Edinburgh NLP.\nMember of the Institute of Behaviour Action and Perception (IPAB) and Edinburgh Graphics Group."
   location         : "Edinburgh"
-  employer         : "The University of Edinburgh"
+  employer         : "UoE"
   pubmed           : 
   googlescholar    : "https://scholar.google.com/citations?user=tV_-0nQAAAAJ&hl=en"
   email            : "s.memery@ed.ac.uk"
