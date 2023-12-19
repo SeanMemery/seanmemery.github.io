@@ -11,7 +11,7 @@ title                    : "Sean Memery"
 title_separator          : "-"
 name                     : &name "Sean Memery"
 description              : &description 
-url                      : https://smemery.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
+url                      : "https://seanmemery.github.io/site/"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "https://seanmemery.github.io/site/"
 teaser                   :  # filename of teaser fallback teaser image placed in /images/, .e.g. "500x300.png"
@@ -96,20 +96,20 @@ author:
   flickr           :
   facebook         :
   foursquare       :
-  github           : "https://github.com/SeanMemery"
+  github           : "SeanMemery"
   google_plus      :
   keybase          :
   instagram        :
   impactstory      : 
   lastfm           :
-  linkedin         : "https://www.linkedin.com/in/sean-memery/"
+  linkedin         : "sean-memery/"
   orcid            : "https://orcid.org/0009-0004-2437-5154"
   pinterest        :
   soundcloud       :
   stackoverflow    : 
   steam            :
   tumblr           :
-  twitter          : "https://twitter.com/seano54321"
+  twitter          : "seano54321"
   vine             :
   weibo            :
   xing             :
