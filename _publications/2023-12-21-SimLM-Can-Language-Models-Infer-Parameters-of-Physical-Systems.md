@@ -5,5 +5,6 @@ permalink: /publication/2023-12-21-SimLM-Can-Language-Models-Infer-Parameters-of
 date: 2023-12-21
 venue: 'Arxiv'
 paperurl: ''
+highlighted: true
 ---
 [Access paper here](){:target="_blank"}
