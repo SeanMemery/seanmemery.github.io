@@ -11,9 +11,9 @@ title                    : "Sean Memery"
 title_separator          : "-"
 name                     : &name "Sean Memery"
 description              : &description 
-url                      : "https://seanmemery.github.io/site/"
+url                      : "https://seanmemery.github.io/site"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
-repository               : "https://seanmemery.github.io/site/"
+repository               : "https://seanmemery.github.io/site"
 teaser                   : "500x300.png" # filename of teaser fallback teaser image placed in /images/, .e.g. "500x300.png"
 breadcrumbs              : false # true, false (default)
 words_per_minute         : 160

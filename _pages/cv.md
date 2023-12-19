@@ -14,7 +14,7 @@ Education
 * B.S. in Mathematics and Computer Science, The University of Edinburgh, 2022
 * Ph.D in Computer Graphics and NLP, The University of Edinburgh, 2026 (expected)
 
-Work experience
+Work Experience
 ======
 * Winter 2023: Teaching Assistant
   * The University of Edinburgh
@@ -34,6 +34,6 @@ Work experience
   
 Publications
 ======
-  <ul>{% for post in site.publications %}
+  <ul>{% for post in site.publications reversed %}
     {% include archive-single-cv.html %}
   {% endfor %}</ul>
