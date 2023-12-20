@@ -14,6 +14,6 @@ My research interests are applying Natural Language Processing techniques to Com
 
 # Highlighted Publications
 {% for post in site.publications reversed %}
-  {% if post.highlighted == true %}
+  {% if post.highlighted == true %} 
     {% include archive-single.html %}
 {% endfor %}
