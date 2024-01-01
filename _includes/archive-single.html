@@ -50,6 +50,14 @@
     <p class="archive__item-excerpt" itemprop="description"><p>{{ post.excerpt | markdownify | remove: '<p>' | remove: '</p>' }}<strong><a href="{{ base_path }}{{ post.url }}" rel="permalink"> Read more</a></strong></p></p>
     {% endif %}
     
+    {% if post.venue %}
+      <p>Venue: {{ post.venue }}</p>
+    {% endif %}
+
+    {% if post.paperurl %}
+      <p>URL: {{ post.paperurl }}</p>
+    {% endif %}
+
     {% if post.authors %}
       <p>Authors: {{ post.authors }}</p>
     {% endif %}
