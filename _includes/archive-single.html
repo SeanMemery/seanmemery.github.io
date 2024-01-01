@@ -53,7 +53,7 @@
     {% if post.collection == 'publications' %}
     <p>
       Venue: {{ post.venue }} <br>
-      URL: {{ post.paperurl }} <br>
+      URL: <a href="{{ post.paperurl }}">{{ post.paperurl }}</a> <br>
       Authors: {{ post.authors }}
     </p>
     {% endif %}
