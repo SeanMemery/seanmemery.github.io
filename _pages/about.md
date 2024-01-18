@@ -15,7 +15,8 @@ Within the NLP CDT of the University of Edinburgh I work on integrating generati
 # Current Projects
 I am currently working on extending my previous paper ([SimLM](https://arxiv.org/abs/2312.14215)) to enable LLMs to reason about and perform tasks in 3D space, and in particular to play the game of [pool through simulation](https://github.com/SeanMemery/pooltool-text). I am developing an evaluation suite in order to rank LLM performance at simple (and eventually more complex) pool tasks and have begun gathering results for a future leaderboard and paper using this metric.
 
-![First ever LLM pool break!](images/pool.gif)
+The first ever LLM pool break!
+![](images/pool.gif)
 
 # Highlighted Publications
 {% for post in site.publications reversed %}
