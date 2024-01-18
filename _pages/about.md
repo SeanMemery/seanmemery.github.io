@@ -10,7 +10,10 @@ redirect_from:
 
 I am a PhD student in the [NLP CDT](https://web.inf.ed.ac.uk/cdt/natural-language-processing) at the [University of Edinburgh](https://www.ed.ac.uk/). My supervisors are [Professor Kartic Subr](https://homepages.inf.ed.ac.uk/ksubr/) and [Professor Mirella Lapata](https://homepages.inf.ed.ac.uk/mlap/). 
 
-My research interests are applying Natural Language Processing techniques to Computer Graphics. I'm currently working on the use of Large Language Models to perform tasks in 3D scenes.
+Within the NLP CDT of the University of Edinburgh I work on integrating generative AI, particularly large language models, into computer graphics systems to generate content, interact with users, and perform reasoning/actions in 3D space.
+
+# Current Projects
+I am currently working on extending my previous paper ([SimLM](https://arxiv.org/abs/2312.14215)) to enable LLMs to reason about and perform tasks in 3D space, and in particular to play the game of [pool through simulation](https://github.com/SeanMemery/pooltool-text). I am developing an evaluation suite in order to rank LLM performance at simple (and eventually more complex) pool tasks and have begun gathering results for a future leaderboard and paper using this metric.
 
 # Highlighted Publications
 {% for post in site.publications reversed %}
