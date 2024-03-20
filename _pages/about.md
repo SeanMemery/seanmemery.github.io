@@ -24,3 +24,8 @@ The first ever LLM pool break!
     {% include archive-single.html %}
   {% endif %}
 {% endfor %}
+
+# Talks
+{% for post in site.talks reversed %}
+  {% include archive-single.html %}
+{% endfor %}
