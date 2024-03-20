@@ -28,7 +28,10 @@ The first ever LLM pool break!
 # Talks
 {% for post in site.talks reversed %}
   **{{ post.title }}**
+
   *{{ post.date | date: "%B %d, %Y" }}*
+
   {{ post.venue }}
+  
   {{ post.location }}
 {% endfor %}
