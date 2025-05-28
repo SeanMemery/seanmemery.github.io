@@ -8,7 +8,7 @@ redirect_from:
   - /about.html
 ---
 
-I am second year PhD student in the [NLP CDT](https://web.inf.ed.ac.uk/cdt/natural-language-processing) at the [University of Edinburgh](https://www.ed.ac.uk/). My supervisors are [Professor Kartic Subr](https://homepages.inf.ed.ac.uk/ksubr/) and [Professor Mirella Lapata](https://homepages.inf.ed.ac.uk/mlap/). I work with the post-doc [Kevin Denamganai](https://kevindenamganai.netlify.app/) with funding from the [NLP Centre for Doctoral Training](https://testgow.epsrc.ukri.org/NGBOViewGrant.aspx?GrantRef=EP/S022481/1) and ELAI (The Edinburgh Laboratory for Integrated Artificial Intelligence).
+I am second year PhD student in the [NLP CDT](https://web.inf.ed.ac.uk/cdt/natural-language-processing) at the [University of Edinburgh](https://www.ed.ac.uk/). My supervisors are [Professor Kartic Subr](https://homepages.inf.ed.ac.uk/ksubr/) and [Professor Mirella Lapata](https://homepages.inf.ed.ac.uk/mlap/). I work with the post-doc [Kevin Denamganai](https://kevindenamganai.netlify.app/) with funding from ELAI (The Edinburgh Laboratory for Integrated Artificial Intelligence).
 
 > ### **Research**
 > <span style="font-size:1.25em;">
