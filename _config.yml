@@ -57,7 +57,7 @@ yandex_site_verification :
 
 # Social Sharing
 twitter:
-  username               : &twitter
+  username               : 
 facebook:
   username               :
   app_id                 :
@@ -82,7 +82,7 @@ analytics:
 author:
   name             : "Sean Memery"
   avatar           : "profile.png"
-  bio              : "PhD student at Edinburgh NLP.\nMember of the Institute of Behaviour Action and Perception (IPAB) and Edinburgh Graphics Group."
+  bio              : "PhD student at Edinburgh NLP.\nMember of the Institute of Behaviour Action and Perception (IPAB) working on language models and physics simulation."
   location         : "Edinburgh"
   employer         : "UoE"
   pubmed           : 
@@ -109,7 +109,7 @@ author:
   stackoverflow    : 
   steam            :
   tumblr           :
-  twitter          : "seano54321"
+  twitter          : 
   vine             :
   weibo            :
   xing             :

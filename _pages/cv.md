@@ -16,6 +16,10 @@ Education
 
 Work Experience
 ======
+* 2024: NLP Researcher
+  * Lightspeed Studios, Tencent London
+  * Took a break from my PhD to research the application of language models to realtime physics environments.
+
 * Winter 2023: Teaching Assistant
   * The University of Edinburgh
   * Teaching assistant for the course Computer Graphics: Rendering. Creating and marking coursework, leading tutorials, and giving lectures.
