@@ -23,7 +23,7 @@ Checkout [the project page](https://seanmemery.github.io/cuetip) for my paper Cu
 ## [xInv: Explainable Optimization of Inverse Problems](https://arxiv.org/abs/2505.64677)
 xInv aims to generate grounded explanations of inverse problems. We focus on two example problems: optimization of a differentiable physics simulation, and the training of a small language model. Our method utilises natural language descriptions of Events (the output of the system during rollouts), Rewards (the optimization objective), and Updates (the changes to the parameters of the system during an optimization step). These are then used to generate explanations of the optimization process.
 
-## [CueTip: An Interactive and Explainable Physics-aware Pool Assistant](https://arxiv.org/abs/2501.18291)
+## [CueTip: An Interactive and Explainable Physics-aware Pool Assistant](https://dl.acm.org/doi/10.1145/3721238.3730742)
 CueTip integrates a language model directly into a pool simulation. Our method allows the language model to act as a facilitator between a user and the system, allowing for the user to ask questions and receive explanations about the game and suggested shots. We train a neural surrogate of traditional pool agents in order to optimize the shot parameters so that the events given by the shot match the events requested by the language model. The events given by the simulator are in natural language, allowing the LM to generate explanations of the physics system that are grounded in real simulation events.
 
 
