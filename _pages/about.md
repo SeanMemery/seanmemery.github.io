@@ -8,7 +8,7 @@ redirect_from:
   - /about.html
 ---
 
-I am third year PhD student in the [NLP CDT](https://web.inf.ed.ac.uk/cdt/natural-language-processing) at the [University of Edinburgh](https://www.ed.ac.uk/). My supervisors are [Professor Kartic Subr](https://homepages.inf.ed.ac.uk/ksubr/) and [Professor Mirella Lapata](https://homepages.inf.ed.ac.uk/mlap/). I work with the post-doc [Kevin Denamganai](https://kevindenamganai.netlify.app/) with funding from ELAI (The Edinburgh Laboratory for Integrated Artificial Intelligence).
+I am a third year PhD student in the [NLP CDT](https://web.inf.ed.ac.uk/cdt/natural-language-processing) at the [University of Edinburgh](https://www.ed.ac.uk/). My supervisors are [Professor Kartic Subr](https://homepages.inf.ed.ac.uk/ksubr/) and [Professor Mirella Lapata](https://homepages.inf.ed.ac.uk/mlap/). I work with the post-doc [Kevin Denamganai](https://kevindenamganai.netlify.app/) with funding from ELAI (The Edinburgh Laboratory for Integrated Artificial Intelligence).
 
 Checkout [the project page](https://seanmemery.github.io/cuetip) for my paper CueTip: An Interactive and Explainable Physics-aware Pool Assistant, soon to be at SIGGRAPH 2025!
 
