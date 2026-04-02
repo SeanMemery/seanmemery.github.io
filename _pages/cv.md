@@ -16,6 +16,10 @@ Education
 
 Work Experience
 ======
+* 2026: Geometry Processing Research Intern
+  * Autodesk, London
+  * Upcoming research internship applying my recent PhD research to industry applications.
+
 * 2024: NLP Researcher
   * Lightspeed Studios, Tencent London
   * Took a break from my PhD to research the application of language models to realtime physics environments.
