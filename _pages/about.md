@@ -10,15 +10,14 @@ redirect_from:
 
 I am a final year PhD student in the [NLP CDT](https://web.inf.ed.ac.uk/cdt/natural-language-processing) at the [University of Edinburgh](https://www.ed.ac.uk/). My supervisors are [Professor Kartic Subr](https://homepages.inf.ed.ac.uk/ksubr/) and [Professor Mirella Lapata](https://homepages.inf.ed.ac.uk/mlap/). I work with the post-doc [Kevin Denamganai](https://kevindenamganai.netlify.app/) with funding from ELAI (The Edinburgh Laboratory for Integrated Artificial Intelligence).
 
-> ### **Research**
-> <span style="font-size:1.25em;">
+> ### Research
 > I work on improving language models' understanding of complex physical systems, with a particular focus on explainability and causal reasoning in 3D simulation environments. My recent work studies how human-interpretable patterns can be learned from simulation traces and used as structured representations of physical behaviour, enabling language models to reason more effectively about dynamics, outcomes, and interventions. My broader research interests include language models, physics simulation, explainable AI, causal modelling, physical reasoning, and neuro-symbolic methods.
-> </span>
 {: .notice--info}
 
 # Latest Work
 
 ## [Discovering High Level Patterns from Simulation Traces](https://arxiv.org/abs/2602.10009)
+### Accepted to SIGGRAPH Asia 2026
 This work investigates how high-level, human-interpretable patterns can be automatically discovered from simulation traces using LLM-based evolutionary programming. Rather than relying only on low-level state trajectories, the method learns structured descriptions of meaningful physical behaviours, providing a semantic interface between simulation data and language models. This improves the ability of language models to understand complex environments and supports more explainable and causally informative reasoning about physical systems.
 
 ## [CueTip: An Interactive and Explainable Physics-aware Pool Assistant](https://dl.acm.org/doi/10.1145/3721238.3730742)

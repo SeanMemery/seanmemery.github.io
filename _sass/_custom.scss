@@ -1,0 +1,341 @@
+/* ==========================================================================
+   CUSTOM VISUAL REFRESH
+   Muted beige + grey palette. No gradients.
+   Loaded last so it overrides the theme defaults.
+   ========================================================================== */
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: $body-color;
+  color: $text-color;
+  letter-spacing: 0.005em;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  background: rgba(111, 100, 85, 0.22);
+}
+
+/* ==========================================================================
+   MASTHEAD
+   ========================================================================== */
+
+.masthead {
+  position: sticky;
+  top: 0;
+  background: #2c2926;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 6px 20px -16px rgba(20, 17, 14, 0.7);
+
+  .masthead__inner-wrap {
+    padding: 0.8em 1em;
+  }
+
+  a {
+    color: $masthead-link-color;
+  }
+}
+
+.masthead__menu-item--lg > a {
+  color: #f4f1ea;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+.greedy-nav {
+  background: transparent;
+
+  a {
+    color: $masthead-link-color;
+    font-weight: 500;
+    letter-spacing: 0.01em;
+
+    &:hover {
+      color: $masthead-link-color-hover;
+    }
+  }
+
+  button {
+    background: rgba(255, 255, 255, 0.1);
+  }
+
+  .visible-links a:before {
+    height: 3px;
+    border-radius: 0;
+    background: #a89a83;
+  }
+
+  .hidden-links {
+    background: #2c2926;
+    border-color: rgba(255, 255, 255, 0.1);
+    box-shadow: 0 18px 40px -18px rgba(0, 0, 0, 0.75);
+
+    a {
+      color: $masthead-link-color;
+
+      &:hover {
+        color: #ffffff;
+        background: rgba(255, 255, 255, 0.06);
+      }
+    }
+
+    li {
+      border-bottom-color: rgba(255, 255, 255, 0.08);
+    }
+
+    &:before {
+      border-color: rgba(255, 255, 255, 0.12) transparent;
+    }
+
+    &:after {
+      border-color: #2c2926 transparent;
+    }
+  }
+}
+
+/* ==========================================================================
+   AUTHOR PROFILE / SIDEBAR
+   ========================================================================== */
+
+.author__avatar img {
+  max-width: 185px;
+  padding: 6px;
+  border-radius: 0;
+  border: 3px solid #ded6c8;
+  background: #fbfaf7;
+  box-shadow: 0 12px 28px -18px rgba(60, 52, 42, 0.55);
+}
+
+.sidebar .author__name {
+  font-family: $header-font-family;
+  font-size: 1.35em;
+  font-weight: 700;
+  letter-spacing: -0.015em;
+  color: $darker-gray;
+}
+
+.author__bio {
+  color: #6b6459;
+  line-height: 1.6;
+}
+
+.author__urls {
+  li {
+    margin-bottom: 4px;
+  }
+
+  a {
+    padding: 6px 10px;
+    border-radius: 0;
+    font-size: 0.92em;
+    text-decoration: none;
+    transition: background-color 0.18s ease, color 0.18s ease;
+
+    &:hover {
+      background: rgba(111, 100, 85, 0.1);
+    }
+  }
+
+  i {
+    width: 1.35em;
+    margin-right: 2px;
+    color: $link-color;
+  }
+}
+
+.author__urls-wrapper button {
+  padding: 0.5em 1.2em;
+  border: 1px solid #6f6455;
+  border-radius: 0;
+  color: #ffffff;
+  background: #6f6455;
+}
+
+/* ==========================================================================
+   PAGE + TYPOGRAPHY
+   ========================================================================== */
+
+.page__title {
+  font-family: $header-font-family;
+  font-size: 2.1em;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: $darker-gray;
+}
+
+.page__content {
+  p,
+  li,
+  dl {
+    font-size: 1.02em;
+    line-height: 1.75;
+  }
+
+  h1 {
+    font-family: $header-font-family;
+    letter-spacing: -0.02em;
+    color: $darker-gray;
+  }
+
+  h2 {
+    position: relative;
+    margin-top: 1.9em;
+    padding-bottom: 0.45em;
+    border-bottom: 0;
+    font-family: $header-font-family;
+    letter-spacing: -0.015em;
+    color: $darker-gray;
+
+    &:after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      width: 2.6em;
+      height: 3px;
+      border-radius: 0;
+      background: #b8ab96;
+    }
+  }
+
+  h3 {
+    color: $darker-gray;
+  }
+
+  a {
+    color: $link-color;
+    text-decoration: none;
+    border-bottom: 1px solid rgba(111, 100, 85, 0.32);
+    transition: border-color 0.18s ease, color 0.18s ease;
+
+    &:hover {
+      border-bottom-color: $link-color;
+    }
+  }
+}
+
+.page__meta {
+  color: #7c756b;
+}
+
+/* ==========================================================================
+   NOTICES (research callout)
+   ========================================================================== */
+
+.notice--info {
+  padding: 1.4em 1.6em;
+  border: 1px solid #ddd4c4;
+  border-left: 4px solid #a4977f;
+  border-radius: 0;
+  background: #ece6db;
+  box-shadow: none;
+  font-size: 1em !important;
+
+  h3 {
+    font-family: $header-font-family;
+    color: $darker-gray;
+  }
+
+  a {
+    color: $link-color;
+  }
+}
+
+/* ==========================================================================
+   PUBLICATION / ARCHIVE CARDS
+   ========================================================================== */
+
+.list__item {
+  .archive__item {
+    margin-bottom: 1.1em;
+    padding: 1.2em 1.4em;
+    background: #fbfaf7;
+    border: 1px solid $border-color;
+    border-radius: 0;
+    box-shadow: 0 1px 2px rgba(36, 31, 26, 0.04);
+    transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+  }
+
+  .archive__item:hover {
+    transform: translateY(-2px);
+    border-color: #cfc4b0;
+    box-shadow: 0 16px 32px -24px rgba(36, 31, 26, 0.5);
+  }
+
+  .archive__item-title {
+    font-family: $header-font-family;
+    letter-spacing: -0.01em;
+  }
+
+  .archive__item-title a {
+    color: $darker-gray;
+    text-decoration: none;
+    border-bottom: 0;
+  }
+
+  .archive__item-title a:hover {
+    color: $link-color;
+  }
+
+  .archive__item:hover .archive__item-title {
+    text-decoration: none;
+  }
+
+  .archive__item-excerpt {
+    color: #5b554c;
+  }
+
+  .page__date {
+    color: #7c756b;
+  }
+}
+
+/* ==========================================================================
+   BUTTONS, TAXONOMY, FOOTER
+   ========================================================================== */
+
+.btn {
+  padding: 0.55em 1.25em;
+  border-radius: 0;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  background: #6f6455;
+  box-shadow: none;
+
+  &:hover {
+    background: #5c5346;
+  }
+}
+
+.btn--inverse {
+  box-shadow: none;
+}
+
+.page__taxonomy-item {
+  border-radius: 0;
+}
+
+.page__footer {
+  color: #7c756b;
+
+  a {
+    color: #5b554c;
+  }
+}
+
+/* ==========================================================================
+   SHARP CORNERS — no rounding anywhere
+   ========================================================================== */
+
+.btn,
+.btn--inverse,
+.page__taxonomy-item,
+.form-search .search-query,
+.comment__avatar,
+.author__urls a {
+  border-radius: 0;
+}

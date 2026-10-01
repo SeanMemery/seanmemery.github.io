@@ -18,7 +18,7 @@ Work Experience
 ======
 * 2026: Geometry Processing Research Intern
   * Autodesk, London
-  * Upcoming research internship applying my recent PhD research to industry applications.
+  * Applied my recent PhD research to industry applications during a research internship.
 
 * 2024: NLP Researcher
   * Lightspeed Studios, Tencent London
@@ -44,4 +44,10 @@ Publications
 ======
   <ul>{% for post in site.publications reversed %}
     {% include archive-single-cv.html %}
+  {% endfor %}</ul>
+
+Talks
+======
+  <ul>{% for post in site.talks reversed %}
+    {% include archive-single-talk-cv.html %}
   {% endfor %}</ul>

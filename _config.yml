@@ -10,7 +10,7 @@ locale                   : "en-UK"
 title                    : "Sean Memery"
 title_separator          : "-"
 name                     : &name "Sean Memery"
-description              : &description 
+description              : &description "Sean Memery — PhD student at Edinburgh NLP working on language models, physics simulation, explainable AI and causal reasoning."
 url                      : "https://seanmemery.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "https://seanmemery.github.io"
