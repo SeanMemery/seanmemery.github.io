@@ -17,7 +17,8 @@ I am a final year PhD student in the [NLP CDT](https://web.inf.ed.ac.uk/cdt/natu
 # Latest Work
 
 ## [Discovering High Level Patterns from Simulation Traces](https://arxiv.org/abs/2602.10009)
-### Accepted to SIGGRAPH Asia 2026
+### [Project page](https://seanmemery.github.io/physics-pattern-learning)
+### Venue: SIGGRAPH Asia 2026
 This work investigates how high-level, human-interpretable patterns can be automatically discovered from simulation traces using LLM-based evolutionary programming. Rather than relying only on low-level state trajectories, the method learns structured descriptions of meaningful physical behaviours, providing a semantic interface between simulation data and language models. This improves the ability of language models to understand complex environments and supports more explainable and causally informative reasoning about physical systems.
 
 ## [CueTip: An Interactive and Explainable Physics-aware Pool Assistant](https://dl.acm.org/doi/10.1145/3721238.3730742)
